@@ -9,15 +9,16 @@
 **🔗 Infrastructure Repository**:* [wealist-terraform-prod](https://github.com/OrangesCloud/wealist-terraform-prod.git)
 
 **📋 상세 아키텍처 문서**: [ARCHITECTURE.md](https://github.com/OrangesCloud/wealist-terraform-prod/blob/main/ARCHITECTURE.md)
-[1. 전체 인프라 개요]
-[2. VPC 및 네트워크 구조]
-[3. Frontend (S3 + CloudFront + Route53)]
-[4. Backend (EC2 + ALB + ASG)]
-[5. Database (RDS PostgreSQL)]
-[6. Cache (ElastiCache Redis)]
-[7. CI/CD (CodeDeploy + ECR)]
-[8. Security Groups 관계도]
-[9. IAM Roles 및 권한]
+- 상세 아키텍처 문서 주요 내용
+- [1. 전체 인프라 개요]
+- [2. VPC 및 네트워크 구조]
+- [3. Frontend (S3 + CloudFront + Route53)]
+- [4. Backend (EC2 + ALB + ASG)]
+- [5. Database (RDS PostgreSQL)]
+- [6. Cache (ElastiCache Redis)]
+- [7. CI/CD (CodeDeploy + ECR)]
+- [8. Security Groups 관계도]
+- [9. IAM Roles 및 권한]
 
 
 ## 📚 기술 문서
