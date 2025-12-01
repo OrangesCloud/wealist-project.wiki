@@ -21,16 +21,6 @@
 - [9. IAM Roles 및 권한]
 
 
-## 📚 기술 문서
-
-### 요구사항 정의서
-- [요구사항 정의서](https://docs.google.com/document/d/169P4DZdy0j5jN2kPn3CWh3zm3XslFIgj4B3PdgGsadg/edit?usp=drive_link)
-### 운영 구성문서
-- [운영 구성문서](https://docs.google.com/document/d/1DGhk45JQCTk1f5wnXaHk4K4Q0DXTMwPVYuiGJPrE9ng/edit?usp=drive_link)
-### 아키텍쳐 다이어그램 정의서
-- [아키텍처 다이어그램 정의서](https://docs.google.com/document/d/1lrmF15LKFsGg9gx9El8Nbu58SL3cWTHSaf1Viv44FlA/edit?tab=t.0#heading=h.ey26ew5hhc1b)
-
-
 
 ## 🔧 트러블슈팅 및 개선기
 
@@ -43,6 +33,16 @@
 - [부하테스트로 터지는 api 잡기](https://squash29.tistory.com/80)
 
 
+
+
+## 📚 기술 문서
+
+### 요구사항 정의서
+- [요구사항 정의서](https://docs.google.com/document/d/169P4DZdy0j5jN2kPn3CWh3zm3XslFIgj4B3PdgGsadg/edit?usp=drive_link)
+### 운영 구성문서
+- [운영 구성문서](https://docs.google.com/document/d/1DGhk45JQCTk1f5wnXaHk4K4Q0DXTMwPVYuiGJPrE9ng/edit?usp=drive_link)
+### 아키텍쳐 다이어그램 정의서
+- [아키텍처 다이어그램 정의서](https://docs.google.com/document/d/1lrmF15LKFsGg9gx9El8Nbu58SL3cWTHSaf1Viv44FlA/edit?tab=t.0#heading=h.ey26ew5hhc1b)
 
 
 
