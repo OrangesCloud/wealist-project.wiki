@@ -34,13 +34,16 @@
 
 ## 🔧 트러블슈팅
 
-### 개발자별 경험담
-- 김혁준
+### 김혁준
 - [.env 환경변수가 너무 많은 상황.](https://resskim-io.github.io/my-blog/cicd/devops/docker/docker-compose-env-management/#-%EC%83%81%ED%99%A9)
-
-
 - [@B - Redis 캐싱 최적화](링크)
 - [@C - DB 성능 튜닝 경험](링크)
+
+### 류명재
+- [비즈니스 메트릭 수집이 안되는 상황](https://squash29.tistory.com/79)
+- [부하테스트로 터지는 api 잡기](https://squash29.tistory.com/80)
+
+
 
 ### 카테고리별 이슈
 - [배포 관련 이슈들](링크)
