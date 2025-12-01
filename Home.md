@@ -35,7 +35,10 @@
 ## 🔧 트러블슈팅
 
 ### 개발자별 경험담
-- [@A - AWS ECS 배포 이슈 해결](링크)
+- 김혁준
+- [.env 환경변수가 너무 많은 상황.](https://resskim-io.github.io/my-blog/cicd/devops/docker/docker-compose-env-management/#-%EC%83%81%ED%99%A9)
+
+
 - [@B - Redis 캐싱 최적화](링크)
 - [@C - DB 성능 튜닝 경험](링크)
 
