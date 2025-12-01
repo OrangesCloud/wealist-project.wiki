@@ -32,7 +32,8 @@
 - [비즈니스 메트릭 수집이 안되는 상황](https://squash29.tistory.com/79)
 - [부하테스트로 터지는 api 잡기](https://squash29.tistory.com/80)
 
-
+### 트러블슈팅 엑셀
+https://docs.google.com/spreadsheets/d/1w4Ip3RxEqH1yRx3mP6sm-1EMCy8gNNC_Jm6oIhGpE8I/edit?gid=0#gid=0
 
 
 ## 📚 기술 문서
