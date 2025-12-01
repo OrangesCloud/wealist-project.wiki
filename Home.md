@@ -35,7 +35,7 @@
 ## 🔧 트러블슈팅 및 개선기
 
 ### 김혁준
-- Docker Compose 환경변수 대통합 - 흩어진 .env 파일 정리하기 [Docker Compose 환경변수 대통합](https://resskim-io.github.io/my-blog/cicd/devops/docker/docker-compose-env-management/#-%EC%83%81%ED%99%A9)
+- [Docker Compose 환경변수 대통합 - 흩어진 .env 파일 정리하기](https://resskim-io.github.io/my-blog/cicd/devops/docker/docker-compose-env-management/#-%EC%83%81%ED%99%A9)
 
 
 ### 류명재
