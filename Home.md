@@ -32,7 +32,7 @@
 
 
 
-## 🔧 트러블슈팅
+## 🔧 트러블슈팅 및 개선기
 
 ### 김혁준
 - [.env 환경변수가 너무 많은 상황.](https://resskim-io.github.io/my-blog/cicd/devops/docker/docker-compose-env-management/#-%EC%83%81%ED%99%A9)
